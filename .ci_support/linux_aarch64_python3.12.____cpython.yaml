@@ -1,3 +1,5 @@
+DOCKER_PLATFORM:
+- linux/aarch64
 channel_sources:
 - conda-forge
 channel_targets:
@@ -16,6 +18,3 @@ target_platform:
 - linux-aarch64
 tbb_devel:
 - '2023'
-zip_keys:
-- - python
-  - channel_sources
