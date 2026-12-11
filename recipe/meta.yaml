@@ -1,5 +1,5 @@
 {% set name = "prophet" %}
-{% set version = "1.5.0" %}
+{% set version = "1.6.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: d9a2eb52dffc8381be2c4b84821abc8c2a3deaaeeea21776396b09d154341c63
+  sha256: a630cd54bbd06d017ef9bb7d7f66069ff33dbb1b255a91c3f43d717cc473fb1b
 
 build:
   skip: true  # [python_impl == 'pypy']
